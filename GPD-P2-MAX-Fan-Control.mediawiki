@@ -9,6 +9,7 @@ Official GPD P2 Max BIOS and drivers page: https://www.gpd.hk/gpdp2maxfirmwaredr
 
 = Setting BIOS Fan policy =
 Shutdown the laptop, hold Del and press Power. Switch to the second tab and set "Fan policy" to "Quiet mode". Press F4 (Fn + 4) to save the settings and reboot.
+[[https://github.com/vadimpanin/GPD-P2-MAX-Fan-Control/blob/master/BIOS-Fan-Policy.jpg]]
 
 = Installing NoteBook FanControl =
 There are multiple ways to write to ACPI registers, but the easiest one (at least on Windows) is to install NoteBook FanControl (nbfc), which makes use of Ring0 driver to get access to EC. While being useful, nbfc is written in C#, tends to eat a bit of CPU (1-2%) and there are probably better alternatives. Anyway, this guide so far uses nbfc and if you can suggest an alternative - please do.
@@ -23,8 +24,9 @@ Possible issues: some users reported Ring0 driver being blacklisted on Windows 1
 * Select `GPD P2 MAX 0.24 BIOS Fan Policy Quiet Mode` profile from the drop-down list (if you don't see it there, make sure that you copied the file in the right folder)
 * Enable fan control by choosing `Enable`
 * (Optional) move Fan Speed slider and verify that fan speed (audible) changes accordingly, then switch back to the rightmost position (Auto)
+[[https://github.com/vadimpanin/GPD-P2-MAX-Fan-Control/blob/master/nbfc-select-profile.png|500px]]
 
-= That's it =
+= How it works =
 This profile has been tested on several devices. The highest temperatures you'll get will be always when the charger is attached.
 
 The profile has 6 fan speeds, with the lowest one being 'fan off'.
@@ -35,6 +37,8 @@ The profile has 6 fan speeds, with the lowest one being 'fan off'.
 * CPU triggered 65C -> 60C – fan: fast
 * CPU triggered 70C -> 65C – fan: fastest
 Fan speed is adjusted every 2 seconds.
+
+If you want to disable fan control, open NoteBook FanControl and choose 'Disable'. Nbfc installs a Windows service by default, it's not enough to simply close the program in order to disable fan control.
 
 = (Optional) Undervolting =
 It is recommended to undervolt your device using Intel XTU. It will allow P2 MAX to work longer while producing less heat. In general, P2 MAX seems to accept well undervolting to -0.085V.
