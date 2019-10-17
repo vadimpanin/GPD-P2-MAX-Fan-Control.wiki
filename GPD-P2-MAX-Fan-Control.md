@@ -2,6 +2,8 @@ GPD P2 MAX Fan can be a bit loud out of the box. There's a way to control fan sp
 
 # BIOS version
 This guide is for BIOS 0.24. If you have an older version - please upgrade before proceeding further.
+Direct download: http://www.gpd.hk/filedownload/29484
+Official GPD P2 Max BIOS and drivers page: https://www.gpd.hk/gpdp2maxfirmwaredriverbios
 
 # BIOS Fan policy
 Shutdown the laptop, hold Del and press Power. Switch to the second tab and set "Fan policy" to "Quiet mode". Press F4 (Fn + 4) to save the settings and reboot.
@@ -11,7 +13,7 @@ There are probably multiple ways to write to ACPI registers, but the easiest one
 You can download nbfc from here https://github.com/hirschmann/nbfc/releases
 
 # Installing GPD P2 MAX fan control profile
-* Download [GPD P2 MAX 0.24 BIOS Fan Policy Quiet Mode.xml](https://github.com/vadimpanin/GPD-P2-MAX-Fan-Control/raw/master/GPD%20P2%20MAX%200.24%20BIOS%20Fan%20Policy%20Quiet%20Mode.xml)
+* Download [GPD P2 MAX 0.24 BIOS Fan Policy Quiet Mode.xml](https://github.com/vadimpanin/GPD-P2-MAX-Fan-Control/raw/master/GPD%20P2%20MAX%200.24%20BIOS%20Fan%20Policy%20Quiet%20Mode.xml) (Right-click + Save As)
 * Copy it to `C:\Program Files (x86)\NoteBook FanControl`
 * Run NoteBook FanControl GUI application
 * Select `GPD P2 MAX 0.24 BIOS Fan Policy Quiet Mode` and then chose Enable
