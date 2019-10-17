@@ -36,3 +36,7 @@ Fan speed is adjusted every 2 seconds.
 
 # (Optional) Undervolting
 It is recommended to undervolt your device using Intel XTU. It will allow P2 MAX to work longer while producing less heat. In general, P2 MAX seems to accept well undervolting to -0.085V.
+You can also tune-up TDP in Intel XTU, because switching to Fan policy: Quiet mode automatically means lowering TDP from 8W to 6W, which leads to performance degradation. Just be sure to watch VRM temperatures while charging is you increase TDP back to 8W.
+
+# Linux support
+NBFC does support Linux, but it requires installing Mono which is a bit of an overkill. There are other approaches, for example this one https://github.com/casainho/GPD_P2_Max-Linux_tweaks/wiki
